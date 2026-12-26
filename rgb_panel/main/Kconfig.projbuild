@@ -1,0 +1,11 @@
+menu "SD music player"
+    config PLAYER_TOUCH_TOGGLE_SWAP
+        bool "Toggle X/Y swap after automatic portrait detection"
+        default n
+    config PLAYER_TOUCH_MIRROR_X
+        bool "Reverse horizontal touch coordinates"
+        default n
+    config PLAYER_TOUCH_MIRROR_Y
+        bool "Reverse vertical touch coordinates"
+        default n
+endmenu
